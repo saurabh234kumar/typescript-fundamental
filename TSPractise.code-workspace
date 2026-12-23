@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Automation/PlaywrightTS_Project"
+		},
+		{
+			"path": "../Automation/Playwright_Practise"
+		}
+	],
+	"settings": {}
+}
